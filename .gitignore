@@ -1,0 +1,17 @@
+# Raw datasets and archives (large, reproducible from source)
+exercise_2_data.zip
+exercise_2_data/
+hdr-jpg.zip
+hdr-jpg/
+
+# Large generated image outputs (regenerate by running the notebook)
+HDR_Final_v3.png
+HDR_final_clean.png
+IMG_4782_processed.jpg
+final_hdr_result.png
+final_hdr_result_v2.png
+result.jpg
+task9_hdr_from_jpg.jpg
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
